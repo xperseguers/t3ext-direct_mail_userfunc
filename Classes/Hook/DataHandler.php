@@ -1,4 +1,5 @@
 <?php
+
 /*
  * This file is part of the TYPO3 CMS project.
  *
@@ -16,7 +17,6 @@ namespace Causal\DirectMailUserfunc\Hook;
 
 use Causal\DirectMailUserfunc\Utility\ItemsProcFunc;
 use Causal\DirectMailUserfunc\Utility\TcaUtility;
-use TYPO3\CMS\Core\Utility\GeneralUtility;
 
 /**
  * This class hooks into \TYPO3\CMS\Core\DataHandling\DataHandler to process the virtual fields.
@@ -28,7 +28,6 @@ use TYPO3\CMS\Core\Utility\GeneralUtility;
  */
 class DataHandler
 {
-
     /**
      * Stores virtual field values into column tx_directmailuserfunc_params.
      * Hook in \TYPO3\CMS\Core\DataHandling\DataHandler
@@ -44,7 +43,7 @@ class DataHandler
             return;
         }
 
-        if (strpos($id, 'NEW') !== false) {
+        if (str_contains($id, 'NEW')) {
             $row = [];
         } else {
             $row = \TYPO3\CMS\Backend\Utility\BackendUtility::getRecord($table, $id);

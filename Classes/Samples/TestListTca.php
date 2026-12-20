@@ -12,7 +12,6 @@ namespace Causal\DirectMailUserfunc\Samples;
  */
 class TestListTca
 {
-
     /**
      * Returns a list of recipients.
      *
@@ -35,7 +34,7 @@ class TestListTca
             $name = !empty($userParameters['name']) ? $userParameters['name'] : 'John Doo';
             $name .= ' #' . $i;
             $email = !empty($userParameters['email']) ? $userParameters['email'] : 'john.doo@gmail.com';
-            list($username, $domain) = explode('@', $email, 2);
+            [$username, $domain] = explode('@', $email, 2);
             $email = $username . '-' . $i . '@' . $domain;
 
             $params['lists']['PLAINLIST'][] = ['name' => $name, 'email' => $email];
@@ -62,8 +61,8 @@ class TestListTca
                         'default' => 1,
                         'range' => [
                             'lower' => 1,
-                        ]
-                    ]
+                        ],
+                    ],
                 ],
                 'name' => [
                     'label' => 'LLL:EXT:direct_mail_userfunc/Resources/Private/Language/locallang_db.xlf:myRecipientListTca.name',
@@ -71,7 +70,7 @@ class TestListTca
                         'type' => 'input',
                         'size' => 20,
                         'eval' => 'trim',
-                    ]
+                    ],
                 ],
                 'email' => [
                     'label' => 'LLL:EXT:direct_mail_userfunc/Resources/Private/Language/locallang_db.xlf:myRecipientListTca.email',
@@ -79,20 +78,20 @@ class TestListTca
                         'type' => 'input',
                         'size' => 20,
                         'eval' => 'trim',
-                    ]
+                    ],
                 ],
             ],
             'types' => [
                 '5' => [
                     'showitem' => 'size,
-                        --palette--;LLL:EXT:direct_mail_userfunc/Resources/Private/Language/locallang_db.xlf:myRecipientListTca.palette.person;person'
-                ]
+                        --palette--;LLL:EXT:direct_mail_userfunc/Resources/Private/Language/locallang_db.xlf:myRecipientListTca.palette.person;person',
+                ],
             ],
             'palettes' => [
                 'person' => [
                     'showitem' => 'name, email',
                 ],
-            ]
+            ],
         ];
 
         return $additionalParameters;

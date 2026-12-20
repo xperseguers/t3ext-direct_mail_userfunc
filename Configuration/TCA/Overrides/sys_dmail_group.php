@@ -1,4 +1,5 @@
 <?php
+
 $tempColumns = [
     'tx_directmailuserfunc_itemsprocfunc' => [
         'exclude' => false,
@@ -8,13 +9,13 @@ $tempColumns = [
             'size' => 40,
             'fieldControl' => [
                 'checkControl' => [
-                    'renderType' => 'checkUserfuncControl'
-                ]
+                    'renderType' => 'checkUserfuncControl',
+                ],
             ],
             'fieldWizard' => [
                 'providerSelector' => [
                     'renderType' => 'providerSelector',
-                ]
+                ],
             ],
             'required' => true,
         ],
@@ -28,15 +29,15 @@ $tempColumns = [
             'rows' => 2,
             'fieldControl' => [
                 'invokeControl' => [
-                    'renderType' => 'invokeUserJsControl'
-                ]
+                    'renderType' => 'invokeUserJsControl',
+                ],
             ],
             'fieldWizard' => [
                 'providerSelector' => [
                     'renderType' => 'jsProviderWizard',
-                ]
+                ],
             ],
-        ]
+        ],
     ],
 ];
 
@@ -47,5 +48,5 @@ $GLOBALS['TCA']['sys_dmail_group']['columns']['type']['config']['items'][] = [
     'value' => '5',
 ];
 $GLOBALS['TCA']['sys_dmail_group']['types']['5'] = [
-    'showitem' => 'type;;;;1-1-1, title;;;;3-3-3, description, tx_directmailuserfunc_itemsprocfunc;;;;5-5-5, tx_directmailuserfunc_params;;;;7-7-7'
+    'showitem' => 'type;;;;1-1-1, title;;;;3-3-3, description, tx_directmailuserfunc_itemsprocfunc;;;;5-5-5, tx_directmailuserfunc_params;;;;7-7-7',
 ];

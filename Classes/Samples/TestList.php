@@ -12,7 +12,6 @@ namespace Causal\DirectMailUserfunc\Samples;
  */
 class TestList
 {
-
     /**
      * Returns a list of recipients.
      *
@@ -33,7 +32,7 @@ class TestList
         for ($i = 0; $i < $sizeOfRecipientList; $i++) {
             $params['lists']['PLAINLIST'][] = [
                 'name' => 'John Doo #' . $i,
-                'email' => 'john.doo-' . $i . '@gmail.com'
+                'email' => 'john.doo-' . $i . '@gmail.com',
             ];
         }
     }

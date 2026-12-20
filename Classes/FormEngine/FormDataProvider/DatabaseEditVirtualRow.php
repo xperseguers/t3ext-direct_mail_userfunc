@@ -1,4 +1,5 @@
 <?php
+
 /*
  * This file is part of the TYPO3 CMS project.
  *
@@ -20,7 +21,6 @@ use TYPO3\CMS\Backend\Form\FormDataProviderInterface;
 
 class DatabaseEditVirtualRow implements FormDataProviderInterface
 {
-
     /**
      * Remove fields depending on switchable controller action in tt_content
      * Restrict category selection based on configuration in tt_content

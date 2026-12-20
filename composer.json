@@ -11,7 +11,9 @@
   ],
   "homepage": "https://github.com/xperseguers/t3ext-direct_mail_userfunc",
   "support": {
-    "issues": "https://github.com/xperseguers/t3ext-direct_mail_userfunc/issues"
+    "docs": "https://docs.typo3.org/p/causal/direct_mail_userfunc/main/en-us/",
+    "issues": "https://github.com/xperseguers/t3ext-direct_mail_userfunc/issues",
+    "source": "https://github.com/xperseguers/t3ext-direct_mail_userfunc"
   },
   "authors": [
     {
@@ -28,9 +30,20 @@
     "typo3/cms-core": "^12 || ^13",
     "directmailteam/direct-mail": "dev-master || 12.x-dev || 13.x-dev"
   },
+  "require-dev": {
+    "friendsofphp/php-cs-fixer": "~3.95.10",
+    "phpstan/phpstan": "2.4.0",
+    "phpunit/phpunit": "^10.5 || ^11.2.5",
+    "typo3/cms-backend": "^12 || ^13"
+  },
   "autoload": {
     "psr-4": {
       "Causal\\DirectMailUserfunc\\": "Classes/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "Causal\\DirectMailUserfunc\\Tests\\": "Tests/"
     }
   },
   "extra": {
@@ -41,5 +54,31 @@
     "typo3/cms": {
       "extension-key": "direct_mail_userfunc"
     }
-  }
+  },
+  "scripts": {
+    "cs": [
+      "php-cs-fixer fix -v --dry-run --config .php-cs-fixer.php"
+    ],
+    "csfix": [
+      "php-cs-fixer fix -v --config .php-cs-fixer.php"
+    ],
+    "test": [
+      "./vendor/bin/phpunit -c Tests/phpunit.xml.dist"
+    ],
+    "stan": [
+      "./vendor/bin/phpstan analyse --memory-limit=1G"
+    ]
+  },
+  "config": {
+    "allow-plugins": {
+      "typo3/cms-composer-installers": true,
+      "typo3/class-alias-loader": true
+    },
+    "sort-packages": true
+  },
+  "repositories": [{
+    "name": "direct_mail",
+    "type": "vcs",
+    "url": "https://github.com/xperseguers/direct_mail"
+  }]
 }

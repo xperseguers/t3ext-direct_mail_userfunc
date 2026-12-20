@@ -1,0 +1,43 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Parameter \#5 \$id of method TYPO3\\CMS\\Core\\DataHandling\\DataHandler\:\:checkValue_SW\(\) expects int, string given\.$#'
+			identifier: argument.type
+			count: 1
+			path: Classes/Hook/DataHandler.php
+
+		-
+			message: '#^Static method Causal\\DirectMailUserfunc\\Utility\\ItemsProcFunc\:\:callWizardFields\(\) invoked with 2 parameters, 1 required\.$#'
+			identifier: arguments.count
+			count: 1
+			path: Classes/Hook/DataHandler.php
+
+		-
+			message: '#^PHPDoc tag @return with type array is incompatible with native type void\.$#'
+			identifier: return.phpDocType
+			count: 1
+			path: Classes/Samples/TestList.php
+
+		-
+			message: '#^Parameter \$pObj of method Causal\\DirectMailUserfunc\\Samples\\TestList\:\:myRecipientList\(\) has invalid type DirectMailTeam\\DirectMail\\Module\\Dmail\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Classes/Samples/TestList.php
+
+		-
+			message: '#^Parameter \$pObj of method Causal\\DirectMailUserfunc\\Samples\\TestList\:\:myRecipientList\(\) has invalid type DirectMailTeam\\DirectMail\\Module\\RecipientList\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Classes/Samples/TestList.php
+
+		-
+			message: '#^Parameter \$pObj of method Causal\\DirectMailUserfunc\\Samples\\TestListTca\:\:myRecipientList\(\) has invalid type DirectMailTeam\\DirectMail\\Module\\Dmail\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Classes/Samples/TestListTca.php
+
+		-
+			message: '#^Parameter \$pObj of method Causal\\DirectMailUserfunc\\Samples\\TestListTca\:\:myRecipientList\(\) has invalid type DirectMailTeam\\DirectMail\\Module\\RecipientList\.$#'
+			identifier: class.notFound
+			count: 1
+			path: Classes/Samples/TestListTca.php

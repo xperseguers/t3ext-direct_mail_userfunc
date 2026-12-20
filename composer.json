@@ -32,9 +32,19 @@
   },
   "require-dev": {
     "friendsofphp/php-cs-fixer": "~3.95.10",
+    "friendsoftypo3/tt-address": "^8.1 || ^9.1 || ^10.0",
     "phpstan/phpstan": "2.4.0",
     "phpunit/phpunit": "^10.5 || ^11.2.5",
-    "typo3/cms-backend": "^12 || ^13"
+    "typo3/cms-backend": "^12 || ^13",
+    "typo3/cms-dashboard": "^12 || ^13",
+    "typo3/cms-extensionmanager": "^12 || ^13",
+    "typo3/cms-filelist": "^12 || ^13",
+    "typo3/cms-frontend": "^12 || ^13",
+    "typo3/cms-lowlevel": "^12 || ^13",
+    "typo3/cms-recycler": "^12 || ^13",
+    "typo3/cms-scheduler": "^12 || ^13",
+    "typo3/cms-tstemplate": "^12 || ^13",
+    "typo3/testing-framework": "^8.3 || ^9.2"
   },
   "autoload": {
     "psr-4": {
@@ -67,6 +77,9 @@
     ],
     "stan": [
       "./vendor/bin/phpstan analyse --memory-limit=1G"
+    ],
+    "test-functional": [
+      "./vendor/bin/phpunit -c Tests/phpunit-functional.xml.dist"
     ]
   },
   "config": {
@@ -76,9 +89,11 @@
     },
     "sort-packages": true
   },
-  "repositories": [{
-    "name": "direct_mail",
-    "type": "vcs",
-    "url": "https://github.com/xperseguers/direct_mail"
-  }]
+  "repositories": [
+    {
+      "name": "direct_mail",
+      "type": "vcs",
+      "url": "https://github.com/xperseguers/direct_mail"
+    }
+  ]
 }

@@ -8,7 +8,6 @@ use DirectMailTeam\DirectMail\Event\RecipientListCompileMailGroupEvent;
 use TYPO3\CMS\Backend\Utility\BackendUtility;
 use TYPO3\CMS\Core\Configuration\ExtensionConfiguration;
 use TYPO3\CMS\Core\Utility\GeneralUtility;
-use TYPO3\CMS\Core\Utility\MathUtility;
 
 class DirectMailEventListener
 {
@@ -27,7 +26,7 @@ class DirectMailEventListener
 
         if ($event instanceof DmailCompileMailGroupEvent) {
             foreach ($groups as $group) {
-                MathUtility::convertToPositiveInteger($group);
+                $group = max(0, (int)$group);
                 if (!$group) {
                     continue;
                 }

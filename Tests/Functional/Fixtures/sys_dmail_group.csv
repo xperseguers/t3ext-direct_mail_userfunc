@@ -1,0 +1,7 @@
+"sys_dmail_group",,,,,,
+,"uid","pid","title","type","tx_directmailuserfunc_itemsprocfunc","tx_directmailuserfunc_params","description"
+,1,0,"Sample provider, 3 plain recipients",5,"Causal\DirectMailUserfunc\Samples\TestList->myRecipientList","3",""
+,2,0,"Sample provider, default parameters",5,"Causal\DirectMailUserfunc\Samples\TestList->myRecipientList","",""
+,3,0,"Provider returning duplicates",5,"Causal\DirectMailUserfunc\Tests\Functional\Fixtures\DuplicatingProvider->getRecipients","",""
+,4,0,"Unknown provider",5,"Does\Not\Exist->foo","",""
+,5,0,"Not a user function list",1,"Causal\DirectMailUserfunc\Samples\TestList->myRecipientList","3",""

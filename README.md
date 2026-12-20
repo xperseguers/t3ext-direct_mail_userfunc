@@ -35,6 +35,7 @@ composer install
 composer cs     # Check the code style (use "composer csfix" to fix it)
 composer stan   # Static analysis (PHPStan)
 composer test   # Unit tests
+composer test-functional   # Functional tests (set typo3DatabaseDriver=pdo_sqlite to use SQLite)
 ```
 
 The CI additionally verifies PSR-4 compliance and runs the tests on every supported combination of PHP and TYPO3.

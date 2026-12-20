@@ -17,7 +17,7 @@ $EM_CONF[$_EXTKEY] = [
         'depends' => [
             'php' => '8.1.0-8.4.99',
             'typo3' => '12.4.0-13.4.99',
-            'direct_mail' => '10.0.0-10.0.99',
+            'direct_mail' => '10.0.0-13.99.99',
         ],
         'conflicts' => [],
         'suggests' => [],

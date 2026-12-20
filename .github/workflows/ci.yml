@@ -136,6 +136,8 @@ jobs:
         run: |
           vendor/bin/phpunit -c Tests/phpunit.xml.dist
       - name: Run functional tests
+        # The 12.x branch of EXT:direct_mail uses syntax which cannot be loaded by PHP 8.1
+        if: matrix.php-versions != '8.1'
         run: |
           vendor/bin/phpunit -c Tests/phpunit-functional.xml.dist
         env:

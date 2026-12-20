@@ -30,8 +30,9 @@ jobs:
           key: ${{ runner.os }}-composer-cs-${{ hashFiles('**/composer.json') }}
           restore-keys: ${{ runner.os }}-composer-cs-
       - name: Use the fork of EXT:direct_mail
-        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist
-        run: composer config repositories.direct_mail vcs https://github.com/xperseguers/direct_mail
+        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist.
+        # "no-api" avoids exhausting the GitHub API rate limit (the fork has many branches)
+        run: composer config repositories.direct_mail '{"type": "vcs", "url": "https://github.com/xperseguers/direct_mail", "no-api": true}'
       - name: Install composer dependencies
         run: composer update --no-progress --prefer-dist
       - name: Check code style
@@ -62,8 +63,9 @@ jobs:
           key: ${{ runner.os }}-composer-stan-${{ hashFiles('**/composer.json') }}
           restore-keys: ${{ runner.os }}-composer-stan-
       - name: Use the fork of EXT:direct_mail
-        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist
-        run: composer config repositories.direct_mail vcs https://github.com/xperseguers/direct_mail
+        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist.
+        # "no-api" avoids exhausting the GitHub API rate limit (the fork has many branches)
+        run: composer config repositories.direct_mail '{"type": "vcs", "url": "https://github.com/xperseguers/direct_mail", "no-api": true}'
       - name: Install composer dependencies
         run: composer update --no-progress --prefer-dist
       - name: Run PHPStan
@@ -118,8 +120,9 @@ jobs:
           key: ${{ runner.os }}-composer-${{ matrix.php-versions }}-${{ matrix.typo3-versions }}--${{ hashFiles('**/composer.json') }}
           restore-keys: ${{ runner.os }}-composer-${{ matrix.php-versions }}-${{ matrix.typo3-versions }}-
       - name: Use the fork of EXT:direct_mail
-        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist
-        run: composer config repositories.direct_mail vcs https://github.com/xperseguers/direct_mail
+        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist.
+        # "no-api" avoids exhausting the GitHub API rate limit (the fork has many branches)
+        run: composer config repositories.direct_mail '{"type": "vcs", "url": "https://github.com/xperseguers/direct_mail", "no-api": true}'
       - name: Install composer dependencies
         run: |
           composer require typo3/cms-core="${{ matrix.typo3-versions }}" --with-all-dependencies --no-progress --prefer-dist --optimize-autoloader
@@ -155,8 +158,9 @@ jobs:
           key: ${{ runner.os }}-composer-psr4-${{ hashFiles('**/composer.json') }}
           restore-keys: ${{ runner.os }}-composer-psr4-
       - name: Use the fork of EXT:direct_mail
-        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist
-        run: composer config repositories.direct_mail vcs https://github.com/xperseguers/direct_mail
+        # Upstream EXT:direct_mail has no branch compatible with TYPO3 v13 on Packagist.
+        # "no-api" avoids exhausting the GitHub API rate limit (the fork has many branches)
+        run: composer config repositories.direct_mail '{"type": "vcs", "url": "https://github.com/xperseguers/direct_mail", "no-api": true}'
       - name: Install composer dependencies
         run: composer update --no-progress --prefer-dist --optimize-autoloader
       - name: Verify PSR-4 namespace correctness

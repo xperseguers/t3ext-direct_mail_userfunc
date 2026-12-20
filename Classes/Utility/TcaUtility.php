@@ -1,4 +1,5 @@
 <?php
+
 /*
  * This file is part of the TYPO3 CMS project.
  *
@@ -14,8 +15,6 @@
 
 namespace Causal\DirectMailUserfunc\Utility;
 
-use TYPO3\CMS\Core\Utility\GeneralUtility;
-
 /**
  * This class allows the TCA to be extended with virtual fields.
  *
@@ -26,7 +25,7 @@ use TYPO3\CMS\Core\Utility\GeneralUtility;
  */
 class TcaUtility
 {
-    const VIRTUAL_PREFIX = 'tx_directmailuserfunc_virtual_';
+    public const VIRTUAL_PREFIX = 'tx_directmailuserfunc_virtual_';
 
     /**
      * Reconfigures the TCA with custom fields.
@@ -64,7 +63,7 @@ class TcaUtility
             // Without a definition for type "5", custom fields are not shown
             // so, we automatically create a basic configuration to show them
             $fields['types']['5'] = [
-                'showitem' => implode(', ', array_keys($fields['columns']))
+                'showitem' => implode(', ', array_keys($fields['columns'])),
             ];
         }
 

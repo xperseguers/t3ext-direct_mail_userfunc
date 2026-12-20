@@ -1,4 +1,5 @@
 <?php
+
 /*
  * This file is part of the TYPO3 CMS project.
  *
@@ -28,7 +29,6 @@ use TYPO3\CMS\Core\Authentication\BackendUserAuthentication;
  */
 class JsProviderWizard extends AbstractNode
 {
-
     /**
      * @return array
      */

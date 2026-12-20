@@ -16,12 +16,10 @@ class DirectMailEventListener
      * Post-processes the list of recipients.
      *
      * @param RecipientListCompileMailGroupEvent $event
-     * @return void
      */
     public function compileRecipientList(
         RecipientListCompileMailGroupEvent|DmailCompileMailGroupEvent $event
-    ): void
-    {
+    ): void {
         $mailGroups = [];
 
         $groups = $event->getMailGroup();

@@ -1,4 +1,5 @@
 <?php
+
 /*
  * This file is part of the TYPO3 CMS project.
  *
@@ -19,7 +20,6 @@ use TYPO3\CMS\Backend\Form\AbstractNode;
 
 class CheckUserfuncControl extends AbstractNode
 {
-
     /**
      * @return array
      */
@@ -49,7 +49,7 @@ class CheckUserfuncControl extends AbstractNode
             'linkAttributes' => [
                 'class' => $class,
                 'data-id' => 'check-' . $this->data['databaseRow']['uid'],
-            ]
+            ],
         ];
         return $result;
     }

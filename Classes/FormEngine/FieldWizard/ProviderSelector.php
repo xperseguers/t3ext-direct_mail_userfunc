@@ -1,4 +1,5 @@
 <?php
+
 /*
  * This file is part of the TYPO3 CMS project.
  *
@@ -18,7 +19,6 @@ use Causal\DirectMailUserfunc\Utility\ItemsProcFunc;
 use TYPO3\CMS\Backend\Form\AbstractNode;
 use TYPO3\CMS\Core\Authentication\BackendUserAuthentication;
 use TYPO3\CMS\Core\Page\JavaScriptModuleInstruction;
-use TYPO3\CMS\Core\Type\Bitmask\JsConfirmation;
 
 /**
  * This class displays a user wizard.
@@ -30,7 +30,6 @@ use TYPO3\CMS\Core\Type\Bitmask\JsConfirmation;
  */
 class ProviderSelector extends AbstractNode
 {
-
     /**
      * @return array
      */

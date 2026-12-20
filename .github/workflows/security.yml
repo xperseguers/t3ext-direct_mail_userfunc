@@ -35,7 +35,8 @@ jobs:
           php-version: '8.4'
           tools: composer
       - name: Use the fork of EXT:direct_mail
-        run: composer config repositories.direct_mail '{"type": "vcs", "url": "https://github.com/xperseguers/direct_mail", "no-api": true}'
+        run: |
+          composer config repositories.direct_mail '{"type": "vcs", "url": "https://github.com/xperseguers/direct_mail", "no-api": true}'
       - name: Allow the Composer plugins of TYPO3
         run: |
           composer config --no-plugins allow-plugins.typo3/cms-composer-installers true

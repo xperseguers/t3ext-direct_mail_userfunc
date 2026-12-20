@@ -1,4 +1,5 @@
 <?php
+
 /*
  * This file is part of the TYPO3 CMS project.
  *
@@ -24,7 +25,6 @@ namespace Causal\DirectMailUserfunc\Utility;
  */
 class ItemsProcFunc
 {
-
     /**
      * Returns true if $itemsProcFunc has a method getWizard().
      *
@@ -33,7 +33,7 @@ class ItemsProcFunc
      */
     public static function hasWizard(string $itemsProcFunc): bool
     {
-        list($className,) = explode('->', $itemsProcFunc);
+        [$className] = explode('->', $itemsProcFunc);
         $ret = false;
         if (!empty($itemsProcFunc) && static::isMethodValid($itemsProcFunc)) {
             $ret = method_exists($className, 'getWizard');
@@ -57,7 +57,7 @@ class ItemsProcFunc
             throw new \RuntimeException($itemsProcFunc . ' has no method getWizard', 1383559688);
         }
 
-        list($className, $methodName) = explode('->', $itemsProcFunc);
+        [$className, $methodName] = explode('->', $itemsProcFunc);
         $wizardJS = trim(call_user_func_array(
             [$className, 'getWizard'],
             [$methodName, &$PA, $row, $checkOnly]
@@ -73,7 +73,7 @@ class ItemsProcFunc
      */
     public static function hasWizardFields(string $itemsProcFunc): bool
     {
-        list($className,) = explode('->', $itemsProcFunc);
+        [$className] = explode('->', $itemsProcFunc);
         $ret = false;
         if (!empty($itemsProcFunc) && static::isMethodValid($itemsProcFunc)) {
             $ret = method_exists($className, 'getWizardFields');
@@ -94,7 +94,7 @@ class ItemsProcFunc
             throw new \RuntimeException($itemsProcFunc . ' has no method getWizardFields', 1383559998);
         }
 
-        list($className, $methodName) = explode('->', $itemsProcFunc);
+        [$className, $methodName] = explode('->', $itemsProcFunc);
         $wizardFields = call_user_func_array(
             [$className, 'getWizardFields'],
             [$methodName]
@@ -110,7 +110,7 @@ class ItemsProcFunc
      */
     public static function isClassValid(string $itemsProcFunc): bool
     {
-        list($className,) = explode('->', $itemsProcFunc);
+        [$className] = explode('->', $itemsProcFunc);
 
         if (!empty($className) && class_exists($className)) {
             return true;
@@ -131,7 +131,7 @@ class ItemsProcFunc
             return false;
         }
 
-        list($className, $methodName) = explode('->', $itemsProcFunc);
+        [$className, $methodName] = array_pad(explode('->', $itemsProcFunc), 2, '');
 
         if (!empty($methodName) && method_exists($className, $methodName)) {
             return true;

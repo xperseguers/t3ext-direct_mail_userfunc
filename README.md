@@ -13,7 +13,7 @@ custom lists are prepared by user functions and may easily reuse your own busine
 
 | Extension | TYPO3 | PHP       | EXT:direct_mail |
 |-----------|-------|-----------|-----------------|
-| 2.4.x     | 12–13 | 8.1 – 8.4 | 12.x, 13.x      |
+| 2.5.x     | 12–13 | 8.1 – 8.5 | 12.x, 13.x      |
 
 The integration with EXT:direct_mail (PSR-14 events `RecipientListCompileMailGroupEvent` and
 `DmailCompileMailGroupEvent`) is stable and is expected to work with any TYPO3 v13 fork of the original extension.

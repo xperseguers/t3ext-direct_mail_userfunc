@@ -17,6 +17,7 @@ The following is a very high level overview of the changes in this extension. Fo
 Version  Changes
 =======  ===========================================================================
 2.5      - Support for the TYPO3 v13 fork of EXT:direct_mail (12.x and 13.x)
+         - Support for PHP 8.5
          - Fix PHP warning when a provider is declared without method
          - Continuous integration, static analysis and functional tests
 2.4      Support for TYPO3 v12 (requires 12.x-compatible direct_mail)

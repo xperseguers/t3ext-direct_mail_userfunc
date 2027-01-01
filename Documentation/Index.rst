@@ -28,7 +28,7 @@ External Providers for Direct Mail
       direct_mail, dynamic list, user function, external provider
 
    :Copyright:
-      2009-2026
+      2009-2027
 
    :Author:
       Xavier Perseguers

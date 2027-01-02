@@ -62,7 +62,11 @@
       "dev-TYPO3v11": "2.3.x-dev"
     },
     "typo3/cms": {
-      "extension-key": "direct_mail_userfunc"
+      "extension-key": "direct_mail_userfunc",
+      "version": "2.5.0",
+      "Package": {
+        "providesPackages": {}
+      }
     }
   },
   "scripts": {
